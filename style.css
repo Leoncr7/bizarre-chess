@@ -814,6 +814,25 @@ body:has(#game-menu:not([hidden]))::after{position:fixed;z-index:0;right:5vw;bot
 @media(max-width:760px){.game-menu{margin:12px auto 28px;padding:20px 14px 22px}.menu-options{grid-template-columns:1fr;gap:9px;margin-top:15px}.menu-options button{min-height:82px;padding:11px 13px}.menu-secondary-actions,body.mobile-mode .menu-secondary-actions{grid-template-columns:1fr 1fr;gap:7px}.menu-secondary-actions button{padding:8px 6px;font-size:6px}.menu-secondary-actions .shop-open-button{font-size:6px}.tutorial-menu-open{font-size:7px}.menu-options button:hover,.menu-secondary-actions button:hover,.tutorial-menu-open:hover,#open-profile:hover{transform:none}}
 @media(max-width:640px){.topbar .settings-open-button{margin-left:0}.topbar .updates-panel{margin-left:auto}.topbar .updates-panel>summary{min-height:42px;padding:0 9px;font-size:7px}.topbar .updates-content{right:0;left:auto;top:calc(100% + 7px);bottom:auto;width:min(340px,calc(100vw - 28px))}}
 @media(max-width:420px){.game-menu h2{font-size:10px}.menu-options button strong{font-size:9px}.menu-options button small{font-size:11px}.menu-secondary-actions,body.mobile-mode .menu-secondary-actions{grid-template-columns:1fr}.menu-secondary-actions button,.menu-secondary-actions .shop-open-button{font-size:7px}.menu-hud{gap:6px}.game-menu .menu-coins,.game-menu .save-note{font-size:6px}}
+
+/* O menu principal usa a mesma identidade pixel/arcade da tela de partida. */
+.game-menu{border:3px solid #514268;border-radius:0;background:#1d1a31;box-shadow:5px 5px 0 #090812,0 0 0 1px #f5b94222}
+.menu-game-title{font-family:'Press Start 2P','Courier New',monospace;font-size:clamp(17px,3vw,27px);line-height:1.8;letter-spacing:0;background:none;color:#ffe994;text-shadow:3px 3px #493552;filter:none}
+.game-menu .menu-kicker{font-family:'Press Start 2P','Courier New',monospace;letter-spacing:.5px;text-shadow:none}
+.menu-title-block::after{height:3px;background:#514268;box-shadow:none}
+.game-menu .menu-coins,.game-menu .save-note{border:2px solid #514268;border-radius:0;clip-path:none;background:#151326;color:#ffe994;font:7px/1.8 'Press Start 2P','Courier New',monospace;letter-spacing:0}
+.game-menu .save-note{color:#c8b9d5}
+.game-menu h2{font:10px/1.8 'Press Start 2P','Courier New',monospace;color:#ffe994;letter-spacing:0;text-shadow:2px 2px #493552}
+.game-menu>p:not(.save-note){font:13px/1.5 'Courier New',monospace}
+.menu-options button{border:3px solid #514268;border-radius:0;clip-path:none;background:#151326;box-shadow:3px 3px 0 #090812;transition:background .15s,border-color .15s}
+.menu-options button:hover{transform:none;border-color:#efc96c;background:#292343;box-shadow:3px 3px 0 #090812}
+.menu-options button span{clip-path:none;border:2px solid #514268;background:#1d1a31;color:#ffe994;font:8px/1.8 'Press Start 2P','Courier New',monospace}
+.menu-options button strong{font:8px/1.8 'Press Start 2P','Courier New',monospace;letter-spacing:0;text-transform:uppercase}
+.menu-options button small{font:12px/1.5 'Courier New',monospace}
+.menu-options button .mode-sigil{stroke:#b69aff;opacity:.13}
+.menu-loadout,.bot-difficulty-control{border:2px solid #514268;border-radius:0;clip-path:none;background:#151326;box-shadow:3px 3px 0 #090812;font-family:'Press Start 2P','Courier New',monospace}
+.tutorial-menu-open,.menu-secondary-actions button,#open-profile{border:2px solid #514268;border-radius:0;background:#151326;box-shadow:3px 3px 0 #090812;font-family:'Press Start 2P','Courier New',monospace}
+.tutorial-menu-open:hover,.menu-secondary-actions button:hover,#open-profile:hover{transform:none;border-color:#efc96c;background:#292343;box-shadow:3px 3px 0 #090812}
 @media(max-height:700px) and (min-width:761px){.game-menu{margin:10px auto 22px;padding:14px 22px 18px}.menu-logo-frame{width:235px}.menu-hud{margin:8px 0}.game-menu h2{margin:6px 0;font-size:13px}.menu-options{margin-top:12px}.menu-options button{min-height:82px;padding:10px 13px}.tutorial-menu-open{min-height:40px;margin-top:10px}.menu-secondary-actions{margin-top:10px}.menu-secondary-actions button{min-height:38px}}
 @media(prefers-reduced-motion:reduce){body:has(#game-menu:not([hidden]))::before,body:has(#game-menu:not([hidden]))::after,.game-menu,.menu-logo-frame,.menu-options button,.menu-secondary-actions button,.tutorial-menu-open,#open-profile{animation:none!important;transition:none!important}}
 
@@ -916,3 +935,95 @@ body:has(#game-menu:not([hidden])) .intro{display:none}
 @media(max-width:700px){.shop-items{grid-template-columns:1fr}.shop-item{min-height:0;grid-template-columns:46px minmax(0,1fr) 112px}.shop-item-icon{width:44px;height:44px}}
 @media(max-width:520px){.shop-dialog{width:calc(100vw - 16px);max-height:calc(100dvh - 16px);padding:24px 13px 18px}.shop-heading{align-items:flex-start;gap:9px;padding-top:4px}.shop-heading .menu-kicker{font-size:8px;letter-spacing:.14em}.shop-heading h2{font-size:clamp(19px,6vw,27px)}.shop-coins{gap:5px;padding:8px 9px;font-size:10px}.shop-coins svg{width:16px;height:16px}.shop-explainer{font-size:11px;margin:12px 0}.shop-items-heading{align-items:flex-start;font-size:9px}.shop-items-heading span{max-width:48%;font-size:10px}.shop-item{grid-template-columns:40px minmax(0,1fr);gap:9px;padding:12px 10px}.shop-item-icon{width:39px;height:39px;grid-row:1/3}.shop-item-controls{grid-column:2;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.shop-state,.shop-buy{min-width:0;font-size:8px}.shop-item-details .shop-power-title{font-size:15px}.shop-power-description{font-size:10px}.shop-recharge,.shop-price{font-size:9px}}
 @media(max-width:360px){.shop-heading{flex-wrap:wrap}.shop-coins{margin-left:auto}.shop-item{grid-template-columns:34px minmax(0,1fr);gap:8px}.shop-item-icon{width:33px;height:33px}.shop-item-controls{grid-column:1/-1}.shop-item-details .shop-power-title{font-size:14px}}
+
+/* Restaura no menu a identidade pixel/arcade usada durante a partida. */
+body:has(#game-menu:not([hidden])) .game-menu{border:3px solid #514268;border-radius:0;background:#1d1a31;box-shadow:5px 5px 0 #090812}
+body:has(#game-menu:not([hidden])) .menu-game-title{background:none;color:#ffe994;font:clamp(17px,3vw,27px)/1.8 'Press Start 2P','Courier New',monospace;letter-spacing:0;text-shadow:3px 3px #493552;filter:none}
+body:has(#game-menu:not([hidden])) .game-menu .menu-kicker{font:8px/1.8 'Press Start 2P','Courier New',monospace;letter-spacing:.5px;text-shadow:none}
+body:has(#game-menu:not([hidden])) .menu-title-block::after{height:3px;background:#514268;box-shadow:none}
+body:has(#game-menu:not([hidden])) .game-menu .menu-coins,body:has(#game-menu:not([hidden])) .game-menu .save-note{border:2px solid #514268;border-radius:0;clip-path:none;background:#151326;color:#ffe994;font:7px/1.8 'Press Start 2P','Courier New',monospace;letter-spacing:0}
+body:has(#game-menu:not([hidden])) .game-menu .save-note{color:#c8b9d5}
+body:has(#game-menu:not([hidden])) .game-menu h2{font:10px/1.8 'Press Start 2P','Courier New',monospace;color:#ffe994;letter-spacing:0;text-shadow:2px 2px #493552}
+body:has(#game-menu:not([hidden])) .menu-options button{border:3px solid #514268;border-radius:0;clip-path:none;background:#151326;box-shadow:3px 3px 0 #090812;transition:background .15s,border-color .15s}
+body:has(#game-menu:not([hidden])) .menu-options button:hover{transform:none;border-color:#efc96c;background:#292343;box-shadow:3px 3px 0 #090812}
+body:has(#game-menu:not([hidden])) .menu-options button span{clip-path:none;border:2px solid #514268;background:#1d1a31;color:#ffe994;font:7px/1.8 'Press Start 2P','Courier New',monospace}
+body:has(#game-menu:not([hidden])) .menu-options button strong{font:8px/1.8 'Press Start 2P','Courier New',monospace;letter-spacing:0;text-transform:uppercase}
+body:has(#game-menu:not([hidden])) .menu-options button .mode-sigil{stroke:#b69aff;opacity:.13}
+body:has(#game-menu:not([hidden])) .menu-loadout,body:has(#game-menu:not([hidden])) .bot-difficulty-control{border:2px solid #514268;border-radius:0;clip-path:none;background:#151326;box-shadow:3px 3px 0 #090812}
+body:has(#game-menu:not([hidden])) .tutorial-menu-open,body:has(#game-menu:not([hidden])) .menu-secondary-actions button,body:has(#game-menu:not([hidden])) #open-profile{border:2px solid #514268;border-radius:0;background:#151326;box-shadow:3px 3px 0 #090812;font-family:'Press Start 2P','Courier New',monospace}
+@media(max-width:420px){body:has(#game-menu:not([hidden])) .menu-game-title{font-size:clamp(14px,5vw,20px)}body:has(#game-menu:not([hidden])) .menu-options button strong{font-size:8px}}
+
+/* Os quatro modos voltam a ter cartões de seleção próprios e bem destacados. */
+#game-menu .menu-options{gap:14px}
+#game-menu .menu-options button{position:relative;grid-template-columns:48px minmax(0,1fr);grid-template-rows:auto auto;min-height:112px;padding:17px 18px;overflow:hidden;border:2px solid #75608e;background:linear-gradient(110deg,#29213b 0%,#171326 76%);box-shadow:inset 5px 0 #a884d0,4px 4px 0 #090812;text-align:left}
+#game-menu .menu-options button span{grid-column:1;grid-row:1/3;z-index:2;display:grid;width:42px;height:42px;place-items:center;border:2px solid #d4b7fa;background:#211a30;color:#f1d9ff;font:9px/1.8 'Press Start 2P','Courier New',monospace}
+#game-menu .menu-options button strong{grid-column:2;align-self:end;color:#fff1c2;font-size:9px;line-height:1.9}
+#game-menu .menu-options button small{grid-column:2;align-self:start;max-width:38ch;color:#c5b8d4;font-size:12px}
+#game-menu .menu-options button .mode-sigil{right:14px;bottom:10px;width:58px;height:58px;stroke:#f4d37d;stroke-width:1.5;opacity:.3}
+#game-menu .menu-options button:nth-child(1){border-color:#d7ae56;box-shadow:inset 5px 0 #d7ae56,4px 4px 0 #090812}
+#game-menu .menu-options button:nth-child(1) span{border-color:#d7ae56;color:#ffe994}
+#game-menu .menu-options button:nth-child(2){border-color:#9a7bc4;box-shadow:inset 5px 0 #9a7bc4,4px 4px 0 #090812}
+#game-menu .menu-options button:nth-child(2) span{border-color:#9a7bc4;color:#d9c1ff}
+#game-menu .menu-options button:nth-child(3){border-color:#5b9da5;box-shadow:inset 5px 0 #5b9da5,4px 4px 0 #090812}
+#game-menu .menu-options button:nth-child(3) span{border-color:#5b9da5;color:#a6f1eb}
+#game-menu .menu-options button:nth-child(4){border-color:#d66f98;box-shadow:inset 5px 0 #d66f98,4px 4px 0 #090812}
+#game-menu .menu-options button:nth-child(4) span{border-color:#d66f98;color:#ffb9d1}
+#game-menu .menu-options button:hover{transform:translateY(-2px);border-color:#fff0ac;background:linear-gradient(110deg,#3a2d4b,#21182f);box-shadow:inset 5px 0 #f5d578,4px 6px 0 #090812}
+#game-menu .menu-options button:hover .mode-sigil{opacity:.62}
+@media(max-width:760px){#game-menu .menu-options button{min-height:92px;padding:13px 14px}}
+#game-menu>h2{margin:10px 0 8px;color:var(--ink);font:800 26px/1.25 'Barlow Condensed',Arial,sans-serif;letter-spacing:.4px;text-transform:none;text-shadow:none}
+@media(max-width:640px){#game-menu>h2{font-size:22px}}
+#game-menu .menu-options button::after{display:none}
+
+/* Loja no mesmo acabamento simples dos cartões de modo. */
+.shop-dialog{border:3px solid #514268;border-radius:0;background:#1d1a31;box-shadow:5px 5px 0 #090812;color:var(--ink)}
+.shop-dialog::before{content:none}
+.shop-heading{border-bottom:2px solid #514268}
+.shop-heading h2{background:none;color:#ffe994;font:12px/1.8 'Press Start 2P','Courier New',monospace;letter-spacing:0;text-shadow:2px 2px #493552;filter:none}
+.shop-heading .menu-kicker,.shop-items-heading{font:8px/1.8 'Press Start 2P','Courier New',monospace;letter-spacing:0;text-shadow:none}
+.shop-coins{border:2px solid #514268;border-radius:0;clip-path:none;background:#151326;box-shadow:3px 3px 0 #090812;color:#ffe994;font:8px/1.8 'Press Start 2P','Courier New',monospace}
+.shop-item{border:2px solid #75608e;border-radius:0;clip-path:none;background:#151326;box-shadow:inset 5px 0 #a884d0,4px 4px 0 #090812}
+.shop-item::before{display:none}
+.shop-item.is-equipped{border-color:#d7ae56;background:#211b26;box-shadow:inset 5px 0 #d7ae56,4px 4px 0 #090812}
+.shop-item.is-unlocked:not(.is-equipped){border-color:#d66f98;box-shadow:inset 5px 0 #d66f98,4px 4px 0 #090812}
+.shop-item-icon{border:2px solid #514268;border-radius:0;clip-path:none;background:#1d1a31;box-shadow:none}
+.shop-state,.shop-buy,.shop-close{border:2px solid #514268;border-radius:0;clip-path:none;background:#1d1a31;box-shadow:3px 3px 0 #090812;font:8px/1.8 'Press Start 2P','Courier New',monospace;letter-spacing:0}
+.shop-state.equipped{border-color:#d7ae56;background:#292343;box-shadow:3px 3px 0 #090812}
+.shop-buy:hover:not(:disabled),.shop-close:hover{transform:none;filter:none;border-color:#efc96c;background:#292343;box-shadow:3px 3px 0 #090812}
+.shop-heading h2{font:800 26px/1.25 'Barlow Condensed',Arial,sans-serif;letter-spacing:.4px;color:var(--ink);text-shadow:none;overflow-wrap:anywhere}
+@media(max-width:520px){.shop-heading h2{font-size:22px}}
+
+/* Painel de atualizações com o mesmo visual da loja e dos modos. */
+.topbar .updates-panel{filter:none}
+.topbar .updates-panel>summary{border:2px solid #514268;border-radius:0;outline:0;background:#151326;color:#ffe994;box-shadow:3px 3px 0 #090812;font:8px/1.8 'Press Start 2P','Courier New',monospace;letter-spacing:0}
+.topbar .updates-panel>summary:hover{border-color:#efc96c;background:#292343}
+.topbar .updates-content{padding:18px;border:3px solid #514268;border-radius:0;background:#1d1a31;color:var(--ink);box-shadow:5px 5px 0 #090812}
+.updates-kicker{color:#c8b9d5;font:7px/1.8 'Press Start 2P','Courier New',monospace;letter-spacing:0}
+.updates-content h2{margin:10px 0 14px;color:#ffe994;font:800 22px/1.25 'Barlow Condensed',Arial,sans-serif;letter-spacing:.4px;text-shadow:none}
+.updates-content .updates-hint{font:12px/1.5 'Courier New',monospace}
+@media(max-width:420px){.updates-content h2{font-size:20px}}
+
+/* Acerta a hierarquia e o encaixe do menu em telas pequenas. */
+body:has(#game-menu:not([hidden])) .intro{display:none!important}
+body:has(#game-menu:not([hidden])) .game-menu{margin:20px auto 32px;padding:clamp(18px,3vw,30px);}
+body:has(#game-menu:not([hidden])) .menu-title-block{margin-bottom:12px;padding-bottom:10px}
+body:has(#game-menu:not([hidden])) .menu-hud{margin:10px auto 14px}
+body:has(#game-menu:not([hidden])) .game-menu>h2{margin:10px 0 5px}
+@media(max-width:640px){
+  body:has(#game-menu:not([hidden])) .topbar{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand brand" "settings updates";justify-items:center;align-items:center;gap:8px;padding:8px 0 12px}
+  body:has(#game-menu:not([hidden])) .topbar .brand{grid-area:brand;width:auto;justify-content:center}
+  body:has(#game-menu:not([hidden])) .topbar .edition{display:none}
+  body:has(#game-menu:not([hidden])) .topbar .settings-open-button{grid-area:settings;justify-self:end}
+  body:has(#game-menu:not([hidden])) .topbar .updates-panel{grid-area:updates;justify-self:start;margin:0}
+  body:has(#game-menu:not([hidden])) .game-menu{margin:12px auto 26px;padding:16px 12px}
+  body:has(#game-menu:not([hidden])) .menu-title-block{margin-bottom:9px}
+  body:has(#game-menu:not([hidden])) .menu-hud{gap:6px;margin:8px auto 10px}
+  body:has(#game-menu:not([hidden])) .game-menu .menu-coins,body:has(#game-menu:not([hidden])) .game-menu .save-note{min-height:32px;padding:5px 8px;font-size:6px}
+  body:has(#game-menu:not([hidden])) #game-menu>h2{font-size:20px;line-height:1.4}
+  body:has(#game-menu:not([hidden])) #game-menu>p:not(.save-note){font-size:12px}
+  body:has(#game-menu:not([hidden])) #game-menu .menu-options{gap:9px;margin-top:14px}
+  body:has(#game-menu:not([hidden])) #game-menu .menu-options button{min-height:78px;padding:10px 12px}
+}
+.topbar .updates-panel[open] .updates-content{position:fixed;z-index:100;top:68px;right:max(16px,calc((100vw - 1120px)/2 + 28px));bottom:auto;left:auto;width:min(370px,calc(100vw - 32px));max-height:calc(100dvh - 84px);overflow:auto}
+@media(max-width:480px){.topbar .updates-panel[open] .updates-content{top:68px;right:12px;left:auto;width:min(340px,calc(100vw - 24px));max-height:calc(100dvh - 84px)}}
+.game-menu .menu-coins::before{display:none;content:none}

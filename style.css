@@ -760,7 +760,6 @@ body.mobile-mode .menu-options button{padding:12px 14px}
 
 /* Arte do título integrada ao cenário da partida. */
 body:has(#game:not([hidden])){position:relative;isolation:isolate}
-body:has(#game:not([hidden]))::before{position:fixed;z-index:-1;inset:0;background:url("fundojogo.jpg") center 42%/min(72vw,760px) auto no-repeat;content:"";opacity:.12;pointer-events:none;image-rendering:pixelated}
 
 /* Menu principal: direção arcade limpa, com HUD e marca do jogo integrados. */
 body:has(#game-menu:not([hidden])) .layout{position:relative;z-index:1}
@@ -1027,3 +1026,34 @@ body:has(#game-menu:not([hidden])) .game-menu>h2{margin:10px 0 5px}
 .topbar .updates-panel[open] .updates-content{position:fixed;z-index:100;top:68px;right:max(16px,calc((100vw - 1120px)/2 + 28px));bottom:auto;left:auto;width:min(370px,calc(100vw - 32px));max-height:calc(100dvh - 84px);overflow:auto}
 @media(max-width:480px){.topbar .updates-panel[open] .updates-content{top:68px;right:12px;left:auto;width:min(340px,calc(100vw - 24px));max-height:calc(100dvh - 84px)}}
 .game-menu .menu-coins::before{display:none;content:none}
+body:has(#game:not([hidden])) .intro{display:none}
+
+@media(max-width:640px){
+  body:has(#game-menu:not([hidden])) .topbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"brand brand" "settings updates";justify-items:stretch;align-items:center;gap:8px;height:auto;padding:8px 0 12px}
+  body:has(#game-menu:not([hidden])) .topbar .brand{grid-area:brand;justify-self:center;width:auto;max-width:100%;white-space:normal;text-align:center}
+  body:has(#game-menu:not([hidden])) .topbar .settings-open-button{grid-area:settings;justify-self:stretch;width:100%;min-width:0;margin:0;padding-inline:6px}
+  body:has(#game-menu:not([hidden])) .topbar .updates-panel{grid-area:updates;position:relative;inset:auto;justify-self:stretch;width:100%;min-width:0;max-width:none;margin:0}
+  body:has(#game-menu:not([hidden])) .topbar .updates-panel>summary{width:100%;min-width:0;min-height:44px;padding:4px 7px;gap:5px;white-space:normal;text-align:center;font-size:7px}
+  body:has(#game-menu:not([hidden])) .topbar .updates-content{top:calc(100% + 6px);right:0;left:auto;width:min(340px,calc(100vw - 24px));transform:none}
+  body:has(#game-menu:not([hidden])) .game-menu{width:100%;max-width:100%;min-width:0;margin:12px auto 24px;padding:16px 12px}
+  body:has(#game-menu:not([hidden])) #game-menu .menu-options button{min-height:76px;padding:10px}
+  body:has(#game-menu:not([hidden])) #game-menu .menu-options button small{font-size:10px}
+}
+@media(orientation:landscape) and (pointer:coarse) and (max-height:500px){
+  body.mobile-mode:has(#game:not([hidden])) .game{align-items:start}
+  body.mobile-mode:has(#game:not([hidden])) .board-column{height:auto;align-self:start;justify-content:flex-start}
+  body:has(#game-menu:not([hidden])) .layout{width:100%;max-width:1100px;padding:6px 12px}
+  body:has(#game-menu:not([hidden])) .topbar{display:flex;height:auto;min-height:42px;padding-bottom:8px}
+  body:has(#game-menu:not([hidden])) .topbar .brand{width:auto;white-space:nowrap}
+  body:has(#game-menu:not([hidden])) .game-menu{max-width:900px;margin:8px auto 14px;padding:12px 18px}
+  body:has(#game-menu:not([hidden])) #game-menu .menu-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  body:has(#game-menu:not([hidden])) #game-menu .menu-options button{min-height:66px;padding:8px 10px}
+  body:has(#game-menu:not([hidden])) .updates-panel{position:relative;inset:auto;width:auto}
+  body.mobile-mode:has(#game:not([hidden])) .player-bar{min-height:32px;height:32px;padding:2px 6px;gap:6px}
+  body.mobile-mode:has(#game:not([hidden])) .player-bar .avatar{width:24px;height:24px;flex-basis:24px}
+  body.mobile-mode:has(#game:not([hidden])) .player-info strong{font-size:8px}
+  body.mobile-mode:has(#game:not([hidden])) .player-info small{font-size:6px}
+  body.mobile-mode:has(#game:not([hidden])) .player-clock{min-width:48px;padding:2px 4px;font-size:7px}
+  body.mobile-mode:has(#game:not([hidden])) .coordinates.files{height:14px}
+  body.mobile-mode:has(#game:not([hidden])) .board{width:min(calc(100dvh - 145px),calc(100vw - 320px));height:min(calc(100dvh - 145px),calc(100vw - 320px));max-width:none;max-height:none;flex:0 0 auto}
+}

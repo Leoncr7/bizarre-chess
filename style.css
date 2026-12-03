@@ -342,7 +342,8 @@ body.power-effects-disabled .power-effect.active{display:none!important}
 .power-effect .effect-glyph{width:clamp(76px,18vw,146px);height:clamp(76px,18vw,146px);display:grid;place-items:center;position:relative;font-size:0;text-shadow:none;animation:none;filter:drop-shadow(4px 4px #171020)}
 .effect-glyph>.stand-icon{width:70%;height:70%;overflow:visible}
 .effect-character{position:absolute;right:-8px;bottom:-7px;padding:5px 6px;background:#171020;border:2px solid currentColor;color:inherit;font:700 9px 'Press Start 2P','Courier New',monospace;text-shadow:none;box-shadow:3px 3px #0008}
-.icon-hamon{color:#ffe277}.icon-arrow{color:#ff72b6}.icon-time{color:#8be7ff}.icon-crimson{color:#ff586e}.icon-diamond{color:#8dffd0}.icon-killer{color:#ffd54c}
+.icon-hamon{color:#ffe277}.icon-arrow{color:#ff72b6}.icon-time{color:#8be7ff}.icon-crimson{color:#ff586e}.icon-diamond{color:#8dffd0}.icon-killer{color:#ffd54c}.icon-whitesnake{color:#9adfff}
+.square.frozen{outline:3px solid #66cfff;outline-offset:-4px;box-shadow:inset 0 0 18px #39a9ff99,0 0 12px #39a9ff88}.square.frozen .piece{filter:sepia(.25) saturate(.7) hue-rotate(155deg) brightness(1.12)}
 .power-effect.power-hamon .effect-glyph::before,.power-effect.power-diamond .effect-glyph::before{content:"";position:absolute;inset:8%;border:4px solid currentColor;box-shadow:0 0 0 6px #171020,0 0 0 10px currentColor;image-rendering:pixelated;z-index:-1}
 .power-effect.power-hamon .effect-glyph::before{animation:hamon-ripple .72s steps(4,end) infinite alternate}
 .power-effect.power-diamond .effect-glyph::before{transform:rotate(45deg) scale(.68);animation:diamond-pulse .55s steps(3,end) infinite alternate}
